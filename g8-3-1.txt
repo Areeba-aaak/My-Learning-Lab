@@ -1,0 +1,49 @@
+Hello, young learners! Welcome back to My Learning Lab. I am Robo, your learning buddy!
+
+Today, we are going to learn about Functions in JavaScript.
+
+By the end of this lesson, you will know what a function is, how to declare it, and how to call it.
+
+Let's begin!
+
+Think about a washing machine. You press one button, and it does many steps for you. It fills the water, washes the clothes, and spins them.
+
+A function in programming works in the same way.
+
+A function is a block of code with a name. It does one job, and we can use it again and again.
+
+Why do we need functions? Because they save time. We write the instructions once, and we use them whenever we need them.
+
+Now, let's see how to make a function. This is called declaring a function.
+
+We start with the word function. Then we write the name of the function. For example, greet.
+
+After the name, we write an open bracket and a close bracket.
+
+Then we write an open curly bracket. Inside the curly brackets, we write the instructions.
+
+Here, our instruction is console dot log, open bracket, Hello in quotation marks, close bracket, semicolon.
+
+Finally, we close the curly bracket.
+
+Now, here is an important point. Declaring a function does not run it. It only teaches the computer what the function does.
+
+To run the function, we call it. We write the name, greet, then an open bracket, a close bracket, and a semicolon.
+
+When we call greet, the computer goes to the function, follows its instructions, and shows Hello in the console.
+
+And we can call it many times! If we call greet three times, Hello is shown three times.
+
+Let's quickly test what we learned.
+
+What do we do to run a function? Do we declare it again, call it by its name, delete it, or close it?
+
+The answer is: we call it by its name.
+
+Now it is your turn!
+
+Imagine a function named sayHi. What two steps do you need, so that it shows a message? Pause the video and think.
+
+First, declare the function. Then, call it. Great job!
+
+Thank you for learning with me. See you in the next lesson. Goodbye!

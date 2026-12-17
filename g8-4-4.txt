@@ -1,0 +1,43 @@
+Hello, young programmers! Welcome back to My Learning Lab. I am Robo, your learning buddy!
+
+Today's lesson is: Handling User Events.
+
+By the end of this lesson, you will be able to explain what an event is, name common events, and use add event listener to respond to a click.
+
+Let's begin!
+
+An event is something that happens on a webpage. It is an action that the page can respond to.
+
+Clicking a button is an event. Typing on the keyboard is an event. Moving the mouse is an event too.
+
+JavaScript can listen for an event, and run code when it happens. This makes a webpage interactive.
+
+For this, we use a method called add event listener.
+
+Look at this HTML. A button, with the id myButton, and the text Click Me.
+
+First, we select the button. let button equals document dot get element by id, myButton.
+
+Next, we write button dot add event listener.
+
+Inside the brackets, we give two things. First, the name of the event, click, in quotation marks. Second, a function to run.
+
+Inside that function, we write console dot log, Button clicked, in quotation marks.
+
+Now, when the user clicks the button, the function runs, and the console shows: Button clicked!
+
+If the user does not click, nothing happens. The code simply waits and listens.
+
+A school example. A quiz page waits for a student to click the Submit button. Then it checks the answer, and shows feedback.
+
+Let's do a quick check!
+
+What do we call an action like a click? That's right, an event!
+
+Which method listens for an event? Excellent, add event listener!
+
+What are the two things we give to add event listener? Yes, the event name, and a function!
+
+Now it's your turn! Create a button with the id myButton. Write code that shows, You clicked the button, when it is clicked.
+
+Fantastic work, young programmers! Keep practising, and I'll see you in the next lesson. Bye!

@@ -1,0 +1,39 @@
+Hello, young programmers! Welcome back to My Learning Lab. I am Robo, your learning buddy!
+
+Today's lesson is: HTML, CSS and JavaScript Together.
+
+By the end of this lesson, you will be able to explain what HTML, CSS and JavaScript do, and how they work together.
+
+Let's begin!
+
+Think about a house. It has walls, paint, and lights that switch on and off.
+
+A webpage is built in the same way, using three technologies.
+
+First, HTML. HTML stands for HyperText Markup Language. It gives a webpage its structure and content. It creates headings, paragraphs, images and buttons. HTML is like the walls of the house.
+
+Second, CSS. CSS stands for Cascading Style Sheets. It controls how things look. It sets colours, fonts, spacing and layout. CSS is like the paint.
+
+Third, JavaScript. It adds behaviour. It can respond to clicks, change the content, and do calculations. JavaScript is like the light switch.
+
+Let's see an example. A school website has a login page.
+
+HTML creates the heading and the login form.
+
+CSS makes the form look neat, with nice colours.
+
+JavaScript checks what the user typed, when the login button is clicked.
+
+Together, these three technologies make webpages that are well structured, attractive and interactive.
+
+Let's do a quick check!
+
+Which technology gives a webpage its structure? That's right, HTML!
+
+Which technology controls the colours and fonts? Excellent, CSS!
+
+Which technology responds when a button is clicked? Yes, JavaScript!
+
+Now it's your turn! Imagine a page with a heading, a button and a background colour. Which technology makes each one?
+
+Fantastic work, young programmers! Keep practising, and I'll see you in the next lesson. Bye!

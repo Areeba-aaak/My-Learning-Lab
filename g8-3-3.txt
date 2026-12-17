@@ -1,0 +1,45 @@
+Hello, young learners! Welcome back to My Learning Lab. I am Robo, your learning buddy!
+
+Today, we are going to learn about Return Values.
+
+By the end of this lesson, you will know what return does, and how to store the value that a function gives back.
+
+Let's begin!
+
+Sometimes, we want a function to give us an answer back. Imagine you ask a shopkeeper for the total price. The shopkeeper does the work and gives the answer back to you.
+
+A function can do the same. It uses the word return.
+
+A return value is the result that a function sends back.
+
+Look at this function. function add, open bracket, a, comma, b, close bracket, open curly bracket.
+
+Inside, we write return a plus b, semicolon. Then we close the curly bracket.
+
+This function has two parameters, a and b. It adds them and returns the result.
+
+Now, let's call it. let result equals add, open bracket, five, comma, three, close bracket, semicolon.
+
+The arguments are five and three. The function adds them and returns eight.
+
+That value, eight, is stored in the variable called result.
+
+Then, console dot log, open bracket, result, close bracket, shows eight on the screen.
+
+Here is an important point. When return runs, the function stops. Any line written after return does not run.
+
+Also, a function that only shows a message does not give a value back. A return value is something we can store and use later.
+
+Let's quickly test what we learned.
+
+What value will the add function return for five and three?
+
+The answer is: eight.
+
+Now it is your turn!
+
+What would the add function return for ten and four? Pause the video and think.
+
+The answer is fourteen. Great work!
+
+Thank you for learning with me. See you in the next lesson. Goodbye!

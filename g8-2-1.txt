@@ -1,0 +1,49 @@
+Hello, young programmers! Welcome back to My Learning Lab. I am Robo, your learning buddy!
+
+Today's lesson is: Making Decisions with if.
+
+By the end of this lesson, you will be able to explain how an if statement works, find conditions in a program, and write a simple if statement.
+
+Let's begin!
+
+We make decisions every day. If it is raining, we take an umbrella.
+
+Programs also need to make decisions. For this, we use an if statement.
+
+An if statement runs instructions only when a condition is true.
+
+A condition is a question with two possible answers: true or false.
+
+Let's look at some code.
+
+First, we create a variable called age, and we store 18 in it.
+
+Then we write the word if. Inside round brackets, we write the condition: age is greater than or equal to 18.
+
+Inside curly brackets, we write the instruction: show the message, you are eligible.
+
+The computer checks the condition. Is 18 greater than or equal to 18? Yes, it is true!
+
+So the message appears on the console.
+
+Now let's change the age to 12.
+
+Is 12 greater than or equal to 18? No, it is false.
+
+So the computer skips the instructions inside the curly brackets. No message appears.
+
+Remember: the condition goes inside round brackets, and the instructions go inside curly brackets.
+
+Here is a school example. If a student's marks are at least 50, the program shows: you have passed.
+
+Let's do a quick check!
+
+When does the code inside an if statement run? That's right, when the condition is true!
+
+Where do we write the condition? Excellent, inside round brackets!
+
+What happens if the condition is false? Yes, the code is skipped!
+
+Now it's your turn! Write an if statement that checks if the temperature is greater than 30. If it is, show: It is hot today.
+
+Fantastic work, young programmers! You can now make your programs take decisions. Keep practising, and I'll see you in the next lesson. Bye!

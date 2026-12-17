@@ -1,0 +1,65 @@
+Hello, young programmers! Welcome back to My Learning Lab. I am Robo, your learning buddy!
+
+Today's lesson is: Operators and Expressions.
+
+By the end of this lesson, you will be able to use arithmetic operators, compare values, and explain how expressions give results.
+
+Let's begin!
+
+Operators are symbols that perform actions on values and variables.
+
+An expression combines values, variables and operators to make a result.
+
+For example, 10 plus 5 is an expression. Its result is 15.
+
+First, let's meet the arithmetic operators. They do calculations.
+
+The plus sign adds numbers.
+
+The minus sign subtracts numbers.
+
+The star sign multiplies numbers.
+
+And the forward slash divides numbers.
+
+Let's write some code. We create a variable called total, and we store 10 plus 5 in it.
+
+The computer calculates the expression, and total now holds 15.
+
+Next, we have comparison operators. They compare two values.
+
+We can check if a value is greater than, or less than, another value.
+
+We can also check if it is greater than or equal to, or less than or equal to.
+
+And three equals signs check if two values are exactly equal.
+
+A comparison always gives a boolean result: true or false.
+
+For example, is total greater than or equal to 15? Total is 15, so the answer is true!
+
+There are also logical operators. They work with conditions.
+
+And, means both conditions must be true.
+
+Or, means at least one condition must be true.
+
+Not, turns true into false, and false into true.
+
+Now, let's go shopping! A book costs 500 rupees, and a notebook costs 150 rupees.
+
+We add the two prices. The total is 650 rupees.
+
+Then we ask: is the total greater than 600? Yes! The result is true.
+
+Let's do a quick check!
+
+Which operator multiplies numbers? That's right, the star sign!
+
+What does a comparison give us? Excellent, true or false!
+
+What is 20 minus 8? Yes, 12!
+
+Now it's your turn! Choose two prices, add them, and check if the total is greater than 1000.
+
+Fantastic work, young programmers! You now know how to use operators and expressions. Keep practising, and I'll see you in the next lesson. Bye!

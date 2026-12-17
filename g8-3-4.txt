@@ -1,0 +1,36 @@
+Hello, young programmers!
+Welcome back to My Learning Lab.
+I am Robo, your learning buddy!
+Today's lesson is: Introduction to Arrays.
+By the end of this lesson, you will be able to explain what an array is, create an array in JavaScript, and find array elements using their index.
+Let's begin!
+Imagine you want to store five subject names.
+Making five separate variables takes a lot of work.
+An array solves this problem.
+An array stores many values in one variable.
+Look at this code.
+We write let subjects equals, and then square brackets.
+Inside the brackets, we put three strings: Math, English, and Computer.
+Each value inside an array is called an element.
+Every element also has a number called an index.
+The index tells us the position of the element.
+Be careful! JavaScript starts counting from zero.
+So Math is at index zero.
+English is at index one.
+Computer is at index two.
+To get an element, we write the array name, and then the index inside square brackets.
+For example, console dot log, subjects, square bracket, zero, shows Math.
+Arrays keep related information together, like all the subjects a student has chosen.
+Let's do a quick check!
+What do we call each value inside an array?
+That's right, an element!
+What is the index of the first element?
+Excellent, it is zero!
+In our subjects array, which element is at index two?
+Yes, it is Computer!
+Now it's your turn!
+Create an array with five of your favourite subjects.
+Then show the first and the third elements using their indexes.
+Fantastic work, young programmers!
+Keep practising, and I'll see you in the next lesson.
+Bye!

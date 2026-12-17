@@ -1,0 +1,41 @@
+Hello, young programmers! Welcome back to My Learning Lab. I am Robo, your learning buddy!
+
+Today's lesson is: Introduction to Loops.
+
+By the end of this lesson, you will be able to explain why we use loops, find repeated instructions, and describe how loops save code.
+
+Let's begin!
+
+Sometimes we do the same thing again and again. For example, clapping your hands five times.
+
+A loop is a programming structure that repeats a group of instructions.
+
+Imagine we want to show the word Welcome five times.
+
+Without a loop, we must write the same line five times.
+
+With a loop, we write the instruction only once, and tell the computer to repeat it five times.
+
+This makes programs shorter and easier to change.
+
+A loop can repeat a fixed number of times.
+
+It can also keep repeating while a condition is true.
+
+A loop needs a way to stop.
+
+If the condition never becomes false, the loop runs forever. This is called an infinite loop.
+
+Here is a school example. A program can use a loop to show the name of every student in a class.
+
+Let's do a quick check!
+
+What does a loop do? That's right, it repeats instructions!
+
+Why are loops useful? Excellent, they make programs shorter!
+
+What do we call a loop that never stops? Yes, an infinite loop!
+
+Now it's your turn! Think about showing Welcome ten times. Explain why a loop is better than writing ten lines.
+
+Fantastic work, young programmers! Keep practising, and I'll see you in the next lesson. Bye!

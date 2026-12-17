@@ -1,0 +1,49 @@
+Hello, young learners! Welcome back to My Learning Lab. I am Robo, your learning buddy!
+
+Today, we are going to learn about Parameters and Arguments.
+
+By the end of this lesson, you will know what a parameter is, what an argument is, and how they are different.
+
+Let's begin!
+
+In the last lesson, our greet function always showed the same message, Hello. But what if we want to greet different people?
+
+For this, a function needs some information to work with. We give this information using a parameter.
+
+A parameter is a variable written inside the brackets when we declare a function.
+
+Look at this code. function greet, open bracket, name, close bracket. Here, name is the parameter.
+
+You can think of a parameter as an empty box. It waits for a value.
+
+Inside the function, we use name like any other variable. We write console dot log, open bracket, Hello in quotation marks, plus name, close bracket.
+
+Now, how does the empty box get its value? When we call the function, we give a value inside the brackets. This value is called an argument.
+
+For example, greet, open bracket, Areeba in quotation marks, close bracket, semicolon.
+
+Here, Areeba is the argument. It goes into the parameter called name.
+
+So, the function shows Hello Areeba.
+
+Let's call it again with Sara. Now it shows Hello Sara.
+
+Same function, different results!
+
+Remember this. The parameter is in the declaration. The argument is in the call.
+
+A function can also have more than one parameter. We separate them with a comma. For example, a comma b. Then, in the call, we give two arguments, in the same order.
+
+Let's quickly test what we learned.
+
+In greet, open bracket, Areeba, close bracket, which one is the argument? Is it greet, name, Areeba, or console dot log?
+
+The answer is: Areeba.
+
+Now it is your turn!
+
+How would you call the greet function to say hello to your own name? Pause the video and think.
+
+You write greet, then your name in quotation marks inside the brackets. Well done!
+
+Thank you for learning with me. See you in the next lesson. Goodbye!

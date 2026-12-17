@@ -1,0 +1,43 @@
+Hello, young programmers! Welcome back to My Learning Lab. I am Robo, your learning buddy!
+
+Today's lesson is: Building Interactive Web Components.
+
+By the end of this lesson, you will be able to explain what a web component is, combine HTML, CSS and JavaScript, and describe how a user action changes a page.
+
+Let's begin!
+
+An interactive web component is a part of a webpage that responds to what the user does.
+
+You see them every day. Buttons, menus, forms, calculators and image galleries are all examples.
+
+Every component has two sides. A visible part, which the user sees. And behaviour, which happens when the user acts.
+
+We build components using all three technologies.
+
+HTML creates the elements. CSS controls how they look. JavaScript controls what happens.
+
+Let's build a simple counter.
+
+First, HTML. We need a number, starting at zero, and a button.
+
+Second, CSS. We make the number big, and the button colourful.
+
+Third, JavaScript. When the user clicks the button, we add one to the number, and update the page.
+
+The user clicks once, and the counter shows 1. They click again, and it shows 2.
+
+Do you see the pattern? The user acts. JavaScript responds. The page changes.
+
+Here is a school example. A lesson page has a Complete button. When a student clicks it, JavaScript changes the status from In Progress to Completed.
+
+Let's do a quick check!
+
+What does an interactive component do? That's right, it responds to user actions!
+
+Which technology controls the behaviour? Excellent, JavaScript!
+
+In our counter, what happens when the button is clicked? Yes, the number increases!
+
+Now it's your turn! Plan a counter. Which HTML elements does it need? Which style would you add? What should happen on a click?
+
+Fantastic work, young programmers! Keep practising, and I'll see you in the next lesson. Bye!

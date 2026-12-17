@@ -1,0 +1,59 @@
+Hello, young programmers! Welcome back to My Learning Lab. I am Robo, your learning buddy!
+
+Today's lesson is: Using else if Statements.
+
+By the end of this lesson, you will be able to explain when else if is useful, check multiple conditions, and understand the order in which they are checked.
+
+Let's begin!
+
+With if else, we had two paths. But what if we need more than two?
+
+For example, a school gives different grades: A, B, C, or needs improvement.
+
+For this, we use else if.
+
+First, the program checks the if condition.
+
+If it is false, it checks the next else if condition.
+
+If none of the conditions is true, the else block runs.
+
+Let's look at some code.
+
+We create a variable called marks, and we store 82 in it.
+
+If marks are 80 or more, we show Grade A.
+
+Else if marks are 70 or more, we show Grade B.
+
+Else if marks are 50 or more, we show Grade C.
+
+Else, we show Needs improvement.
+
+Now let's run it. Is 82 greater than or equal to 80? Yes, it is true!
+
+So the console shows: Grade A. All the other blocks are skipped.
+
+Now let's change the marks to 60.
+
+Is 60 greater than or equal to 80? No.
+
+Is 60 greater than or equal to 70? No.
+
+Is 60 greater than or equal to 50? Yes!
+
+So the console shows: Grade C.
+
+Remember: conditions are checked from top to bottom. When one is true, its block runs, and the rest are skipped.
+
+Let's do a quick check!
+
+When do we use else if? That's right, when there are more than two choices!
+
+In which order are conditions checked? Excellent, from top to bottom!
+
+What grade do we get for 75 marks? Yes, Grade B!
+
+Now it's your turn! Write a program that shows Excellent for 90 or more, Good for 70 or more, Pass for 50 or more, and Fail otherwise.
+
+Fantastic work, young programmers! You can now make programs with many choices. Keep practising, and I'll see you in the next lesson. Bye!

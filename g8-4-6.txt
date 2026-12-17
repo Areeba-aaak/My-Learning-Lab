@@ -1,0 +1,43 @@
+Hello, young programmers! Welcome back to My Learning Lab. I am Robo, your learning buddy!
+
+Today's lesson is: Debugging and Testing JavaScript Programs.
+
+By the end of this lesson, you will be able to explain what debugging is, name common errors, and describe how testing improves a program.
+
+Let's begin!
+
+Every programmer makes mistakes. Even experts! What matters is how we find and fix them.
+
+Debugging means finding and correcting errors in a program.
+
+There are three common kinds of errors.
+
+First, a syntax error. The code breaks a writing rule, like a missing bracket or quotation mark. The program cannot run.
+
+Second, a runtime error. The program starts, but something goes wrong while it is running.
+
+Third, a logical error. The program runs, but gives the wrong answer.
+
+Imagine a calculator that should add numbers, but it subtracts. There is no error message. The answer is simply wrong. That is a logical error.
+
+How do we find it? By testing.
+
+Testing means trying a program with different inputs, and checking if the results are correct.
+
+We test the calculator with two and three. We expect five. But it shows minus one. So we know there is a mistake.
+
+To help us, we use the browser console and developer tools. They show error messages, and the output of our code.
+
+After fixing the mistake, we run the program again, and check that the problem is gone.
+
+Let's do a quick check!
+
+What does debugging mean? That's right, finding and fixing errors!
+
+Which error gives a wrong answer, with no message? Excellent, a logical error!
+
+What do we do after fixing a mistake? Yes, we test again!
+
+Now it's your turn! A program should add two numbers, but shows the wrong result. How would you test it, and find the mistake?
+
+Congratulations, young programmers! You have finished all the lessons of Grade 8 JavaScript. Keep practising, and keep building. I am so proud of you. Bye!

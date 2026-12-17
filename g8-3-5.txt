@@ -1,0 +1,38 @@
+Hello, young programmers!
+Welcome back to My Learning Lab.
+I am Robo, your learning buddy!
+Today's lesson is: Working with Array Elements.
+By the end of this lesson, you will be able to access array elements, update values in an array, and use methods to add and remove elements.
+Let's begin!
+Look at this array of fruits.
+It has three elements: Apple, Banana, and Mango.
+We can access an element using its index.
+Fruits, square bracket, one, gives us Banana, because counting starts from zero.
+We can also change an element.
+We write fruits, square bracket, one, then equals, Orange.
+Now index one stores Orange, and Banana is gone.
+Next, let's add a new element.
+The push method adds a value to the end of an array.
+Fruits dot push, Grapes, puts Grapes at the end.
+Now the array has four elements.
+The pop method does the opposite.
+It removes the last element from the array.
+Fruits dot pop removes Grapes.
+Finally, the length property tells us how many elements are in an array.
+Our fruits array has three elements, so fruits dot length is three.
+Be careful!
+The last index is always one less than the length.
+These tools help programs manage lists, like a shopping cart that grows and shrinks.
+Let's do a quick check!
+Which method adds an element to the end of an array?
+That's right, the push method!
+Which method removes the last element?
+Excellent, the pop method!
+What does the length property tell us?
+Yes, how many elements the array has!
+Now it's your turn!
+Create an array of three colours.
+Change the second colour, add one new colour using push, and show the array length.
+Fantastic work, young programmers!
+Keep practising, and I'll see you in the next lesson.
+Bye!

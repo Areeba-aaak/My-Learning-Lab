@@ -1,0 +1,57 @@
+Hello, young programmers! Welcome back to My Learning Lab. I am Robo, your learning buddy!
+
+Today's lesson is: Solving Problems Using Algorithms.
+
+By the end of this lesson, you will be able to explain what an algorithm is, find the steps to solve a problem, and write simple pseudocode.
+
+Let's begin!
+
+An algorithm is a clear list of steps used to solve a problem, or to complete a task.
+
+You use algorithms every day. To make a cup of tea, you boil water, add the tea, add milk, and pour it into a cup.
+
+The order of the steps is important.
+
+Before writing a program, a programmer thinks about four things.
+
+First, understand the problem.
+
+Second, find the input. What information do we need?
+
+Third, decide the processing. What should we do with that information?
+
+Fourth, know the output. What result do we expect?
+
+We can write an algorithm in simple words, as a flowchart, or as pseudocode.
+
+Pseudocode shows the logic of a program in simple steps. It does not need the exact rules of a programming language.
+
+Let's write an algorithm to add two numbers.
+
+Step 1: Start.
+
+Step 2: Input the first number.
+
+Step 3: Input the second number.
+
+Step 4: Add the two numbers.
+
+Step 5: Display the sum.
+
+Step 6: End.
+
+Now let's test it. If the first number is 5 and the second number is 7, the sum is 12.
+
+A good plan makes programming easier, because we organise the solution before we write the code.
+
+Let's do a quick check!
+
+What is an algorithm? That's right, a clear list of steps to solve a problem!
+
+In our example, what do we do after we input both numbers? Excellent, we add them!
+
+What is the output? Yes, the sum!
+
+Now it's your turn! Write pseudocode that takes a student's marks in two subjects, adds them, and displays the total.
+
+Fantastic work, young programmers! You can now plan a solution using an algorithm. Keep practising, and I'll see you in the next lesson. Bye!

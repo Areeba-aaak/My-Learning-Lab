@@ -1,0 +1,37 @@
+Hello, young programmers!
+Welcome back to My Learning Lab.
+I am Robo, your learning buddy!
+Today's lesson is: Introduction to Objects.
+By the end of this lesson, you will be able to explain what an object is, name its properties and values, and create and use a simple object.
+Let's begin!
+Think about one student.
+A student has a name, an age, and a grade.
+An object stores all this related information in one place.
+Look at this code.
+We write let student equals, and then curly brackets.
+Inside the brackets, we write properties.
+Each property has a name, which we call a key, and a value.
+The first property has the key name, and the value Areeba.
+The second has the key age, and the value sixteen.
+The third has the key grade, and the value eight.
+We write a colon between each key and its value, and a comma between the properties.
+To read a value, we use dot notation.
+We write the object name, a dot, and then the key.
+For example, console dot log, student dot name, shows Areeba.
+Now, what is the difference between an array and an object?
+An array stores an ordered list, and we find items by their index.
+An object stores named properties, and we find values by their key.
+A school system can use an object to keep all the information about one student.
+Let's do a quick check!
+What do we call the name of a property?
+That's right, the key!
+Which notation do we use to read a value from an object?
+Excellent, dot notation!
+How do we show the name of the student object?
+Yes, student dot name!
+Now it's your turn!
+Create an object named book with three properties: title, author, and pages.
+Then show the title and the author using dot notation.
+Fantastic work, young programmers!
+Keep practising, and I'll see you in the next lesson.
+Bye!

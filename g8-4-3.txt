@@ -1,0 +1,41 @@
+Hello, young programmers! Welcome back to My Learning Lab. I am Robo, your learning buddy!
+
+Today's lesson is: Changing Webpage Content.
+
+By the end of this lesson, you will be able to explain how JavaScript changes a webpage, and use text content to update text.
+
+Let's begin!
+
+In the last lesson, we selected an element. Now, let's change it.
+
+JavaScript can change what a webpage shows, without us editing the HTML again.
+
+For this, we use the property called text content. It reads or updates the text inside an element.
+
+Look at this HTML. A paragraph, with the id message, and the text Welcome.
+
+First, we select the paragraph. let item equals document dot get element by id, message.
+
+Then we write item dot text content, equals, Welcome to My Learning Lab, in quotation marks.
+
+When this line runs, the text on the page changes.
+
+Before, the page showed Welcome. Now, it shows Welcome to My Learning Lab!
+
+The HTML file did not change. JavaScript changed the page for the user.
+
+This is very useful. A learning website can change the message from Start Lesson to Lesson Completed, after a student finishes an activity.
+
+Remember the two steps. First, select the element. Second, change its text content.
+
+Let's do a quick check!
+
+Which property changes the text inside an element? That's right, text content!
+
+What must we do before changing an element? Excellent, select it!
+
+Does JavaScript change the HTML file itself? No, it changes what the page shows!
+
+Now it's your turn! Create a paragraph with the id result. Select it, and change its text to: Your lesson is complete.
+
+Fantastic work, young programmers! Keep practising, and I'll see you in the next lesson. Bye!

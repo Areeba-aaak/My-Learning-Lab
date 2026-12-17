@@ -1,0 +1,53 @@
+Hello, young programmers! Welcome back to My Learning Lab. I am Robo, your learning buddy!
+
+Today's lesson is: Using if else Statements.
+
+By the end of this lesson, you will be able to explain what if else does, find the two decision paths, and write an if else statement.
+
+Let's begin!
+
+In the last lesson, we learned that an if statement runs code when a condition is true.
+
+But what if the condition is false? We can give the program another path.
+
+For this, we use if else.
+
+The if block runs when the condition is true.
+
+The else block runs when the condition is false.
+
+Let's look at some code.
+
+We create a variable called marks, and we store 65 in it.
+
+Then we check: are marks greater than or equal to 50?
+
+If yes, we show the word Pass.
+
+Otherwise, inside else, we show the word Fail.
+
+The computer checks: is 65 greater than or equal to 50? Yes, it is true!
+
+So the console shows: Pass. The else block is skipped.
+
+Now let's change the marks to 30.
+
+Is 30 greater than or equal to 50? No, it is false.
+
+So the if block is skipped, and the else block runs. The console shows: Fail.
+
+Remember: only one of the two blocks runs, never both.
+
+Here is a real example. An online exam system can check a student's marks, and show Pass or Fail.
+
+Let's do a quick check!
+
+Which block runs when the condition is true? That's right, the if block!
+
+Which block runs when the condition is false? Excellent, the else block!
+
+Can both blocks run at the same time? No, only one!
+
+Now it's your turn! Write an if else statement that checks if a number is even or odd. Hint: use the remainder sign.
+
+Fantastic work, young programmers! You can now write programs with two paths. Keep practising, and I'll see you in the next lesson. Bye!

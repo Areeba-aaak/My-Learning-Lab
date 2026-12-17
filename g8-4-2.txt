@@ -1,0 +1,43 @@
+Hello, young programmers! Welcome back to My Learning Lab. I am Robo, your learning buddy!
+
+Today's lesson is: Selecting HTML Elements.
+
+By the end of this lesson, you will be able to explain why JavaScript selects elements, and use get element by id to select one.
+
+Let's begin!
+
+A webpage is made of HTML elements, like headings, paragraphs and buttons.
+
+Before JavaScript can change an element, it must first find it. This is called selecting the element.
+
+Imagine a classroom. To call a student, you use their name.
+
+In HTML, we can give an element a special name. It is called an id.
+
+Look at this HTML. A paragraph, with the id message, and the text Hello Student.
+
+To select this paragraph, we use document dot get element by id.
+
+Inside the brackets, we write the id in quotation marks.
+
+Look at this code. let item equals document dot get element by id, message.
+
+Now, the variable called item refers to the paragraph.
+
+We can use item to read the paragraph, or to change it.
+
+Remember, each id should be unique. Only one element on the page should have that id. Then JavaScript can find it easily.
+
+A school example. A page has a paragraph with an announcement. JavaScript selects it, so it can update the announcement later.
+
+Let's do a quick check!
+
+Which method selects an element by its id? That's right, get element by id!
+
+What do we write inside its brackets? Excellent, the id, in quotation marks!
+
+Should two elements have the same id? No, an id must be unique!
+
+Now it's your turn! Write a paragraph with the id welcome. Then select it with JavaScript.
+
+Fantastic work, young programmers! Keep practising, and I'll see you in the next lesson. Bye!

@@ -1,0 +1,47 @@
+Hello, young programmers! Welcome back to My Learning Lab. I am Robo, your learning buddy!
+
+Today's lesson is: Getting Input and Displaying Output.
+
+By the end of this lesson, you will be able to explain input and output, ask the user for information, and show the result.
+
+Let's begin!
+
+First, what is input? Input is information that we give to a program.
+
+And what is output? Output is the information or result that the program gives back.
+
+For example, when you type your name, that is input. When the screen says hello to you, that is output.
+
+In a web browser, we can ask for input using prompt.
+
+Prompt opens a small box with a question. The user types an answer, and presses OK.
+
+Let's write some code. We create a variable called name, and we use prompt to ask: Enter your name.
+
+Whatever the user types is stored inside the variable.
+
+Now we show the output. We use console dot log to write Hello, followed by the name.
+
+The plus sign joins the two pieces of text together.
+
+So if the user types Sara, the console shows: Hello Sara.
+
+There is another way to show output. It is called alert.
+
+Alert shows a message in a popup box on the screen.
+
+So remember: prompt asks for information. Console dot log writes in the console. And alert shows a popup message.
+
+Together, input and output let a program talk with its user.
+
+Let's do a quick check!
+
+What do we call information given to a program? That's right, input!
+
+Which function asks the user a question? Excellent, prompt!
+
+Which function shows a popup message? Yes, alert!
+
+Now it's your turn! Write a program that asks for your favourite subject, and shows a message with that subject.
+
+Fantastic work, young programmers! You now know how to get input and display output. Keep practising, and I'll see you in the next lesson. Bye!
